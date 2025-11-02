@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\bin\Debug\net8.0\Taskgame8.exe
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\bin\Debug\net8.0\Taskgame8.deps.json
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\bin\Debug\net8.0\Taskgame8.runtimeconfig.json
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\bin\Debug\net8.0\Taskgame8.dll
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\bin\Debug\net8.0\Taskgame8.pdb
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.dll
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\refint\Taskgame8.dll
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.pdb
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\Taskgame8.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\Taskgame8\Taskgame8\obj\Debug\net8.0\ref\Taskgame8.dll
